@@ -1,0 +1,27 @@
+
+# Build artifacts
+build/
+
+# Generated executable
+image/bin/system_monitor
+
+# Logs
+logs/
+*.log
+
+# Debug files
+*.core
+core
+
+# Temporary files
+*.tmp
+*.swp
+*~
+
+# IDE settings
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+
